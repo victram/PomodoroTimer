@@ -38,6 +38,7 @@
   "build": {
     "appId": "com.pomodorotimer.app",
     "productName": "Pomodoro Timer",
+    "publish": null,
     "directories": {
       "output": "release"
     },
